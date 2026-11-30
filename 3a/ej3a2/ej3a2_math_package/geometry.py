@@ -11,8 +11,8 @@ def square_area(side_length: float) -> float:
     Returns:
     - float: the area of the square.
     """
-    # Write here your code
-    pass
+    resultat = side_length * side_length
+    return resultat
 
 
 def rectangle_area(base_length: float, height: float) -> float:
@@ -26,8 +26,8 @@ def rectangle_area(base_length: float, height: float) -> float:
     Returns:
     - float: the area of the rectangle.
     """
-    # Write here your code
-    pass
+    resultat = base_length * height
+    return resultat
 
 
 def triangle_area(base_length: float, height: float) -> float:
@@ -41,8 +41,8 @@ def triangle_area(base_length: float, height: float) -> float:
     Returns:
     - float: the area of the triangle.
     """
-    # Write here your code
-    pass
+    resultat = 0.5 * base_length * height
+    return resultat
 
 
 def circle_area(radius: float) -> float:
@@ -55,5 +55,6 @@ def circle_area(radius: float) -> float:
     Returns:
     - float: the area of the circle
     """
-    # Write here your code
-    pass
+    pi = 3.141592653589793
+    resultat = pi * (radius ** 2)
+    return resultat

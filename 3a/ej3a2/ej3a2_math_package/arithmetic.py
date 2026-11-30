@@ -2,11 +2,10 @@
 import math
 
 def power(base: float, exponent: float) -> float:
-	# Write your code here
-	pass
+	resultat = base ** exponent
+	return resultat
 
 def square_root(num_1: float) -> float:
-	# Write your code here
-	pass
-
+	resultat = num_1 ** 0.5
+	return resultat
 
